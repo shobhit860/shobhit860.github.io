@@ -15,7 +15,7 @@
   <script>
     try { if (localStorage.getItem('sg-theme') === 'dark') document.documentElement.dataset.theme = 'dark'; } catch {}
   </script>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=20261224">
   <script src="portfolio.js" defer></script>
 </head>
 <body>
@@ -49,7 +49,7 @@
           <svg class="icon light-only" aria-hidden="true"><use href="#moon"/></svg>
           <svg class="icon dark-only" aria-hidden="true"><use href="#sun"/></svg>
         </button>
-        <a class="btn secondary resume" href="Shobhit_Gupta_Full_Stack.pdf" download aria-label="Download résumé as a PDF">
+        <a class="btn secondary resume" href="Shobhit_Gupta_Full_Stack.pdf?v=20261224" download="Shobhit_Gupta_Full_Stack.pdf" aria-label="Download résumé as a PDF">
           <svg class="icon" aria-hidden="true"><use href="#download"/></svg>Resume
         </a>
         <button class="icon-button menu" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav"><svg class="icon" aria-hidden="true"><use href="#menu"/></svg></button>
@@ -115,7 +115,7 @@
           </button>
           <div class="project-meta">Full stack</div>
           <h3>Folio Press</h3>
-          <p>I built an art print store with separate guest and account carts. At checkout, Spring Boot calculates the total from catalog prices, saves the order and clears the cart in one transaction.</p>
+          <p>I built a searchable art print store with separate guest and account carts. During simulated checkout, Spring Boot calculates the total from catalog prices, saves the order and clears the cart in one transaction.</p>
           <ul class="tags" aria-label="Folio Press technologies"><li>Java 21</li><li>Spring Boot</li><li>React</li><li>PostgreSQL</li></ul>
           <div class="actions">
             <button class="btn primary" data-open="store"><svg class="icon" aria-hidden="true"><use href="#bag"/></svg>Try cart demo</button>
@@ -145,15 +145,34 @@
       <h2 id="experience-heading">Experience<span>.</span></h2>
       <div class="jobs">
         <article class="job">
-          <div class="job-heading"><h3>Capgemini</h3><p>Software Engineer</p></div>
-          <p class="date">May 2024 – Dec 2026</p>
-          <p class="job-copy">On a team of six, I connected React components to Spring Boot APIs. When a user reported a problem, I traced the action from the browser through the Java service to the SQL query.</p>
-          <p class="job-copy">I also wrote regression tests with Selenium WebDriver and Robot Framework to catch issues in key user workflows.</p>
+          <div class="job-heading">
+            <h3>Capgemini</h3>
+            <p>Software Engineer</p>
+          </div>
+          <div class="date">
+            <p><time datetime="2024-05">May 2024</time> – <time datetime="2026-12">Dec 2026</time></p>
+            <p class="job-location"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>Bengaluru and Noida</p>
+          </div>
+          <ul class="job-copy">
+            <li>Built and maintained REST APIs in Java and Spring Boot and connected them to React.js components.</li>
+            <li>Added request validation and exception handling in Spring Boot. Kept business logic in services and database operations in repositories.</li>
+            <li>Traced errors from the user interface through API calls and database queries to find and fix production bugs.</li>
+            <li>Automated UI tests for key workflows with Robot Framework and Selenium WebDriver.</li>
+            <li>Reviewed code on GitHub and resolved merge conflicts as part of a six-person development team.</li>
+          </ul>
         </article>
         <article class="job">
-          <div class="job-heading"><h3>Tata Consultancy Services</h3><p>Assistant System Engineer</p></div>
-          <p class="date">Nov 2023 – Apr 2024</p>
-          <p class="job-copy">I started my engineering career at TCS, building small Java applications during training. I practised object-oriented design, wrote REST endpoints and SQL queries, and completed debugging and version control exercises.</p>
+          <div class="job-heading">
+            <h3>Tata Consultancy Services (TCS)</h3>
+            <p>Assistant System Engineer Trainee</p>
+          </div>
+          <div class="date">
+            <p><time datetime="2023-11">Nov 2023</time> – <time datetime="2024-04">Apr 2024</time></p>
+          </div>
+          <ul class="job-copy">
+            <li>Built Java training projects that combined object-oriented programming, REST APIs and SQL.</li>
+            <li>Completed training in the software development life cycle (SDLC) and graded assessments on debugging, coding standards and version control.</li>
+          </ul>
         </article>
         <div class="education">
           <svg class="icon" aria-hidden="true"><use href="#education"/></svg>
